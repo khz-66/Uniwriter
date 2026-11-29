@@ -13,4 +13,4 @@ UniWriter ist ein bildbasierter Text- und Zeichen-Editor für Android, mit dem s
 
 **​Direkter Export:** Fertige Texte können mit einem Tipp als transparente PNG-Datei oder als fertig formatierte HTML-Seite gespeichert werden.
 
-<mark>Der Installer meldet ein veraltetes Android, da die App mit APDE Processing erstellt wurde! "Trotzdem installieren" auswählen.</mark>
+<mark>Der Installer meldet ein veraltetes Android, da die App mit APDE Processing erstellt wurde! Unter "Weitere Details" bitte "Trotzdem installieren" auswählen.</mark>
