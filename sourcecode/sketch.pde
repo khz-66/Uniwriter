@@ -156,7 +156,7 @@ int getModeAreaHeight() {
 }
 
 int getControlBoxHeight() {
-  return sPx(145);
+  return sPx(185);
 }
 
 int getExportButtonHeight() {
@@ -771,23 +771,26 @@ int[] getControlLayoutRects() {
 void drawControlText() {
   int[] r = getControlLayoutRects();
   int x = r[0], y = r[1], w = r[2], h = r[3];
-  int pad = sPx(14);
+  int pad = sPx(12);
 
   fill(44, 62, 80);
   noStroke();
   rect(x, y, w, h, sPx(12));
 
   fill(190, 200, 205);
-  textSize(sFont(30, 30, 36));
+  textSize(sFont(28, 24, 32));
   textAlign(LEFT, TOP);
   text("TEXT-KONTROLLE", x + pad, y + pad);
 
   fill(255);
-  textSize(sFont(34, 30, 36));
+  int bodySize = sFont(28, 24, 32);
+  textSize(bodySize);
+  textLeading(bodySize * 1.2);
   String s = getControlText();
-  int textTop = y + pad + sPx(40);
+  int textTop = y + pad + sPx(34);
   text(s, x + pad, textTop, w - 2 * pad, h - (textTop - y) - pad);
 }
+
 
 int[] getExportLayoutMetrics() {
   int gap = getGap();
